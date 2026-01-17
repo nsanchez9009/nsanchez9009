@@ -1,6 +1,6 @@
 *he/him*
 
-### Computer Science Major at the University of Central Florida.
+### Full Stack Software Engineer
 
 If your looking to collaborate on something or just want to get in contact, send me an <a href="mailto:nsanchez9009@gmail.com">email!</a>
 
